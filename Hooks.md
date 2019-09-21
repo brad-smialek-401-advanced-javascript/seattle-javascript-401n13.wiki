@@ -16,3 +16,6 @@ function Counter() {
 }
 
 export default Counter;
+
+
+https://miro.medium.com/max/7104/1*V95Z8EecOdh01Pste56KfA.png
